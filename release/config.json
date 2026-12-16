@@ -1,0 +1,20 @@
+{
+  "GenesisMissionAutoComplete": {
+    "Enabled": true,
+    "OnMissionStart": true,
+    "CheckIntervalSeconds": 2.0,
+    "MessageOnMissionEnd": true,
+    "EndMessage": "Mission marked complete. Item rewards and the mission bonus are only given if you finish the mission.",
+    "ChatSender": "Missions",
+    "MissionFragments": [],
+    "ExcludedFragments": [
+      "vrbattle",
+      "teleporttovr",
+      "finalbattle"
+    ],
+    "Debug": false,
+    "RevokeOnCancel": true,
+    "CancelMessage": "Mission ended too soon - auto-complete not added.",
+    "CancelGraceSeconds": 120.0
+  }
+}

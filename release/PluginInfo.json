@@ -1,0 +1,7 @@
+{
+  "FullName": "GenesisMissionAutoComplete",
+  "Description": "Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away. The ascension boss fights on both Genesis maps are excluded. Silent apart from one message when the mission ends. ASA port of the ASE plugin.",
+  "Version": 1.0,
+  "MinApiVersion": 2.03,
+  "Dependencies": []
+}
